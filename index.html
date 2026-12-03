@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dodli Nandi — Technical Writer / Information Developer</title>
 <meta name="color-scheme" content="light">
-<meta name="description" content="Dodli Nandi — Information Developer II & Technical Writer. Documentation, UX writing, and DAP content that ships like a product.">
+<meta name="description" content="Dodli Nandi — Information Developer II. Technical writing, knowledge management, and product content that ships like a product.">
 <meta name="theme-color" content="#f7f5f1">
 <style>
   :root{
@@ -148,6 +148,39 @@
   footer .ps{margin-top:24px; border-top:1px solid var(--rule); padding-top:20px;}
   footer b{color:var(--text);}
 
+
+  .archive-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:20px; margin-top:24px;}
+  .archive-card{border:1px solid var(--rule); border-radius:10px; background:var(--panel); padding:18px; display:flex; flex-direction:column; gap:6px;}
+  .archive-card h3{margin:0; font-size:var(--fs-md);}
+  .archive-card .tag{font-size:var(--fs-xs); color:var(--muted); text-transform:uppercase; letter-spacing:0.06em;}
+  .archive-card .tagline{color:var(--text); margin:4px 0 8px;}
+  .link-list{list-style:none; padding:0; margin:0;}
+  .link-list li{padding:9px 0; border-top:1px solid var(--rule); font-size:var(--fs-sm); color:var(--body-text);}
+  .link-list li a{display:block; font-weight:700; margin-bottom:2px;}
+
+
+  .seci-flow{font-size:var(--fs-xs); color:var(--accent); font-weight:700; letter-spacing:0.05em; text-transform:uppercase;}
+  .seci-note{color:var(--muted); font-size:var(--fs-sm); margin-top:18px;}
+
+
+  /* readability overrides */
+  body{line-height:1.8;}
+  p{margin:0 0 16px; max-width:62ch;}
+  p.lede{font-size:var(--fs-md); margin-bottom:12px;}
+  p.short{margin-bottom:12px;}
+  .stat-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:14px; margin-top:28px;}
+  .stat-card{display:flex; flex-direction:column; gap:6px; border:1px solid var(--rule); border-radius:10px; background:var(--panel); padding:16px;}
+  .stat-card b{font-size:var(--fs-xl); color:var(--accent); line-height:1.1;}
+  .stat-card span{font-size:var(--fs-sm); color:var(--muted); line-height:1.5;}
+  .group{margin-top:8px;}
+  .group h4{margin:28px 0 10px; padding-top:14px; border-top:1px solid var(--rule);}
+  .group ul{list-style:none; padding:0;}
+  .group li{margin-bottom:12px; padding-left:0; font-size:var(--fs-sm); line-height:1.7;}
+  .group li b{color:var(--accent);}
+  details.more{border:none; background:none; padding:0; margin-top:8px;}
+  details.more>summary{display:inline-block; border:1px solid var(--rule); border-radius:20px; padding:6px 14px; background:var(--panel); font-size:var(--fs-sm);}
+  .archive-card .tagline,.archive-card p{line-height:1.6;}
+
   @media (max-width:600px){
     .hero h1{font-size:26px;}
     nav{font-size:var(--fs-xs); gap:5px 12px;}
@@ -162,6 +195,8 @@
       <a href="#about">About</a>
       <a href="#changelog">Career changelog</a>
       <a href="#samples">Work samples</a>
+      <a href="#km">Knowledge management</a>
+      <a href="#archive">Marketing archive</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#recognition">Recognition</a>
@@ -174,20 +209,23 @@
 
   <div class="hero">
     <h1>Dodli Nandi</h1>
-    <div class="role">Information Developer II · Technical Writer at Whatfix</div>
-    <div class="version">v8.2.0 — shipped: turned 500+ support tickets into UX copy, in-app guidance, and release notes</div>
+    <div class="role">Information Developer II at Whatfix · Technical Writing · Knowledge Management · Product Content</div>
   </div>
 
   <section id="about">
     <h2>About</h2>
-    <p class="lede">I write documentation the way an engineer ships a release — versioned, tested against real support tickets, and measured by whether it actually closes the knowledge gap. Ten years across editing, content marketing, and product documentation.</p>
-    <p>I work at the intersection of engineers, product managers, designers, and customer-facing teams as an Information Developer Group POC at Whatfix, a Digital Adoption Platform. My job is content, but my method is product thinking: every article, release note, and in-app message is a small piece of software that either closes a knowledge gap or doesn't.</p>
-    <p>I approach feedback the same way I approach a manuscript: clarify first, understand second, improve continuously.</p>
-    <ul class="stats">
-      <li><b>500+</b> support tickets mined for knowledge gaps using Claude AI agents</li>
-      <li><b>$374K+</b> — size of the account that adopted an AI feature after reading its release note</li>
-      <li><b>25</b> accounts onboarded within weeks of the SSO release</li>
-    </ul>
+    <p class="lede"><b>Technical writing. Knowledge management. Product content.</b></p>
+    <p class="short">I treat all three like a software release: versioned, tested against real support tickets, and measured by whether they close the knowledge gap.</p>
+    <p class="short">Ten years across editing, content marketing, and product documentation.</p>
+    <p class="short">At Whatfix, a Digital Adoption Platform, I'm an Information Developer Group POC. I work with engineers, product managers, designers, and customer-facing teams.</p>
+    <p class="short">I write the docs, release notes, and in-app content. I also capture what teams and customers already know (using the SECI model and AI) so it reaches users inside the product.</p>
+    <p class="short">My method is product thinking: every article, release note, and in-app message is a small piece of software that either closes a knowledge gap or doesn't.</p>
+    <p class="short">I approach feedback the same way I approach a manuscript: clarify first, understand second, improve continuously.</p>
+    <div class="stat-grid">
+      <div class="stat-card"><b>500+</b><span>support tickets mined for knowledge gaps using Claude AI agents</span></div>
+      <div class="stat-card"><b>$374K+</b><span>size of the account that adopted an AI feature after reading its release note</span></div>
+      <div class="stat-card"><b>25</b><span>accounts onboarded within weeks of the SSO release</span></div>
+    </div>
   </section>
 
   <section id="changelog">
@@ -237,49 +275,50 @@
     <div class="group">
       <h4>AI-first documentation and product workflows</h4>
       <ul>
-        <li>Leveraged AI agents (Claude) to identify 500+ support tickets and turn them into product insights, UX copy changes, and in-app guidance content.</li>
-        <li>Wrote a release note for an AI feature; the account that adopted it after reading was $374K+ in size.</li>
+        <li><b>SECI model:</b> Turned what people know into what the product teaches, with AI doing the combining. <a href="#km">See how →</a></li>
+        <li><b>500+ tickets:</b> Used Claude AI agents to turn support tickets into product insights, UX copy changes, and in-app guidance.</li>
+        <li><b>$374K+ account:</b> Wrote a release note for an AI feature. The account that adopted it after reading was $374K+ in size.</li>
       </ul>
     </div>
-
     <div class="group">
       <h4>Release management and product documentation</h4>
       <ul>
-        <li>Contributed to self-service adoption, reducing onboarding from hours to minutes through documentation on single sign-on and end-user authentication; 25 customer accounts onboarded within a few weeks of release.</li>
-        <li>Managed deliverables including Confluence articles, release notes, and troubleshooting/FAQ guides.</li>
-        <li>Audited content-reuse models such as snippets and glossaries for consistency across the knowledge base.</li>
-        <li>Contributed to product taxonomy and UX copy decisions early in the cycle — often before a feature reached build stage, not just after it shipped.</li>
-        <li>Project managed stakeholder questions and sprint demo expectations in an agile environment.</li>
+        <li><b>SSO docs:</b> Cut onboarding from hours to minutes with documentation on single sign-on and end-user authentication. 25 accounts onboarded within a few weeks.</li>
+        <li><b>Deliverables:</b> Confluence articles, release notes, and troubleshooting/FAQ guides.</li>
+        <li><b>Content reuse:</b> Audited snippets and glossaries for consistency across the knowledge base.</li>
+        <li><b>Early input:</b> Shaped product taxonomy and UX copy before features reached build stage, not just after they shipped.</li>
+        <li><b>Stakeholders:</b> Managed stakeholder questions and sprint demo expectations in an agile environment.</li>
       </ul>
     </div>
 
+    <details class="more">
+      <summary>More from this role · enablement, quality, collaboration</summary>
     <div class="group">
       <h4>Product enablement and community engagement</h4>
       <ul>
-        <li>Authored 10+ community articles on feature use-cases and accessibility topics, tracking customer engagement.</li>
-        <li>Used Camtasia, Snagit, and Canva alongside Gemini to create release demo and product videos.</li>
-        <li>Authored in-app content based on customer use-cases and issues surfaced through Zendesk and customer calls.</li>
+        <li><b>Community:</b> Wrote 10+ articles on feature use-cases and accessibility. Tracked customer engagement.</li>
+        <li><b>Videos:</b> Made release demos and product videos with Camtasia, Snagit, Canva, and Gemini.</li>
+        <li><b>In-app content:</b> Written from customer use-cases and issues surfaced through Zendesk and customer calls.</li>
       </ul>
     </div>
-
     <div class="group">
       <h4>Localization, usability, and content quality</h4>
       <ul>
-        <li>Reviewed and published German-translated content for accuracy and quality.</li>
-        <li>Conducted a usability study on documentation, presented at Whatfix jointly with Document360.</li>
-        <li>Monitored customer feedback on Document360 and in-product for improved content outcomes.</li>
+        <li><b>German content:</b> Reviewed and published translated content for accuracy and quality.</li>
+        <li><b>Usability study:</b> Studied documentation usability and presented it at Whatfix jointly with Document360.</li>
+        <li><b>Feedback loop:</b> Monitored customer feedback on Document360 and in-product.</li>
       </ul>
     </div>
-
     <div class="group">
       <h4>Collaboration, quality, and continuous improvement</h4>
       <ul>
-        <li>Functioned as a track lead, maintaining quality checks, content audits, Jira tracking, and content publishing.</li>
-        <li>Attended weekly scrums, UAT, and release bug bashes to share product enhancements.</li>
-        <li>Wrote UX copy to build product clarity and address customer queries.</li>
-        <li>Worked closely with engineers to resolve content-success issues and broken links flagged in documentation, including tracing recurring "why isn't this showing up" tickets to undocumented root causes (missing Self-Help tags, hidden character limits, Task List visibility).</li>
+        <li><b>Track lead:</b> Ran quality checks, content audits, Jira tracking, and publishing.</li>
+        <li><b>Team rhythm:</b> Weekly scrums, UAT, and release bug bashes.</li>
+        <li><b>UX copy:</b> Wrote copy for product clarity and to answer customer queries.</li>
+        <li><b>Root causes:</b> Worked with engineers on content-success issues and broken links. Traced recurring "why isn't this showing up" tickets to undocumented causes: missing Self-Help tags, hidden character limits, Task List visibility.</li>
       </ul>
     </div>
+    </details>
 
     <details>
       <summary>Show earlier releases · v1.0.0 – v7.0.0</summary>
@@ -399,6 +438,93 @@
           <div class="label">Outcome</div>
           <span class="outcome-badge">"Accessible" turned from checklist item into a testable standard</span>
         </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="km">
+    <h2>🧠 Knowledge management at Whatfix</h2>
+    <p>Support teams know things. Engineers know things. Customers know things. Most of it never gets written down.</p>
+    <p>I used the <b>SECI model</b> to catch that tacit knowledge, turn it into explicit knowledge with AI, and give it back to users through DAP content.</p>
+
+    <div class="archive-grid">
+
+      <div class="archive-card">
+        <div class="tag">1 · Socialization</div>
+        <div class="seci-flow">Tacit → Tacit</div>
+        <h3>Listen where knowledge lives</h3>
+        <p>Customer calls, Zendesk threads, scrums and release bug bashes. The know-how that sits in people's heads, shared in conversation with support, engineers and PMs.</p>
+      </div>
+
+      <div class="archive-card">
+        <div class="tag">2 · Externalization</div>
+        <div class="seci-flow">Tacit → Explicit</div>
+        <h3>Put the unwritten into words</h3>
+        <p>Gut feelings became written facts. A recurring 'content isn't showing up' complaint was traced to undocumented causes: Self-Help tags, hidden character limits, Task List visibility.</p>
+      </div>
+
+      <div class="archive-card">
+        <div class="tag">3 · Combination</div>
+        <div class="seci-flow">Explicit → Explicit</div>
+        <h3>Let AI connect the dots</h3>
+        <p>Claude AI agents read 500+ support tickets and combined them with documentation into named themes: customer journey, knowledge gap, proposed fix.</p>
+      </div>
+
+      <div class="archive-card">
+        <div class="tag">4 · Internalization</div>
+        <div class="seci-flow">Explicit → Tacit</div>
+        <h3>Teach inside the product</h3>
+        <p>Insights became DAP content: in-app guidance, beacons, pop-ups and release notes. Users learn by doing, in the flow of work, so the knowledge becomes their own.</p>
+      </div>
+
+    </div>
+    <p class="seci-note">The loop never stops. Every in-app message creates new customer conversations, and the cycle starts again.</p>
+  </section>
+
+  <section id="archive">
+    <h2>📦 Marketing archive</h2>
+    <p>Before documentation, I wrote to get opened, read and clicked. Every link below is real work.</p>
+
+    <div class="archive-grid">
+
+      <div class="archive-card">
+        <div class="tag">v7.0.0 · ContactPoint360 × Zinus</div>
+        <h3>Zinus, US D2C e-commerce</h3>
+        <p class="tagline">The full campaign kitchen, from idea to inbox. Based in Tracy, California; audience: American shoppers.</p>
+        <ul class="link-list">
+          <li><a href="https://drive.google.com/drive/folders/1obhEylFrGdFQnjhNtbIhC4CjvF_81eaM?usp=sharing" target="_blank" rel="noopener">Creative briefs →</a>Where every campaign starts. The idea, the audience, the goal.</li>
+          <li><a href="https://drive.google.com/drive/folders/1IKw0Fl7tMp9L6g1bdx9kVfCRyxS6gdZH?usp=sharing" target="_blank" rel="noopener">Email creatives →</a>The finished emails. Copy and design, ready for the inbox.</li>
+          <li><a href="https://drive.google.com/drive/folders/12kcOYSXzMRdC0IGGFyCsYxV3NyvBol4h?usp=sharing" target="_blank" rel="noopener">SEO content and strategy →</a>Content built to be found on Google, with a plan behind it.</li>
+          <li><a href="https://drive.google.com/drive/folders/1rD2V8OX8hHXRNeXxxiGLYIAQV_WDu0Ub?usp=sharing" target="_blank" rel="noopener">Flows and journeys →</a>Automated messages that guide a shopper from browsing to buying.</li>
+          <li><a href="https://drive.google.com/drive/folders/1chDCJUWm3qvu9yiWAn7C2J5WMiFOcnKK?usp=sharing" target="_blank" rel="noopener">Email and SMS campaigns →</a>Sales, launches and promos that go straight to the customer.</li>
+          <li><a href="https://docs.google.com/spreadsheets/d/181wAdGxZwTq5K6sooUwFRRAuSZBUe3uD/edit?usp=sharing&amp;ouid=111412941331011127324&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Content calendar →</a>What goes out, when, and why. The plan that keeps it on track.</li>
+        </ul>
+      </div>
+
+
+      <div class="archive-card">
+        <div class="tag">v6.0.0 · Great Learning, Bangalore</div>
+        <h3>EdTech for working professionals</h3>
+        <p class="tagline">Complex tech, simple words. AI, ML and data science for young and mid-career learners.</p>
+        <ul class="link-list">
+          <li><a href="https://drive.google.com/drive/folders/1b2fxZrIHfJ3IZQHcv3aAqZO8JhoOhtId?usp=sharing" target="_blank" rel="noopener">Work samples →</a>How I make AI and data science easy to say yes to.</li>
+        </ul>
+      </div>
+
+
+      <div class="archive-card">
+        <div class="tag">v2.0.0 · IDP Connect, Chennai</div>
+        <h3>Study abroad (formerly Hotcourses)</h3>
+        <p class="tagline">Big decisions, big dreams. Words that help Indian students choose.</p>
+        <ul class="link-list">
+          <li><a href="https://www.hotcoursesabroad.com/india/international/university-prospectus.html" target="_blank" rel="noopener">University prospectus →</a>A university's story, told for students deciding where to study.</li>
+          <li><a href="https://www.hotcoursesabroad.com/india/why-study-abroad/how-to-study-abroad/how-to-study-abroad-with-less-money/" target="_blank" rel="noopener">Article: study abroad with less money →</a>The first worry of every student. Budget. Answered.</li>
+          <li><a href="https://www.hotcoursesabroad.com/india/blog/an-insight-into-brexit-and-potential-benefits-for-indian-students/" target="_blank" rel="noopener">Blog: Brexit and Indian students →</a>Big news, explained for the students it affects.</li>
+          <li><a href="https://www.hotcoursesabroad.com/india/find-your-course/how-to-choose-the-right-study-abroad-destinations/study-in-australia/" target="_blank" rel="noopener">Landing page: Study in Australia →</a>Copy and a lead form that turn curious readers into enquiries.</li>
+          <li><a href="https://www.prnewswire.com/in/news-releases/the-video-chat-feature-launched-by-hotcourses-india-that-meets-the-needs-of-the-students-looking-to-study-abroad-642433723.html" target="_blank" rel="noopener">Press release: video chat launch →</a>A new feature announced to the media, live on PR Newswire.</li>
+          <li><a href="https://www.hotcoursesabroad.com/india/australia/school-college-university/rmit-university-royal-melbourne-institute-of-technology-university/72225/international.html" target="_blank" rel="noopener">RMIT University overview →</a>A profile so well received that RMIT itself sent appreciation. 🏆</li>
+        </ul>
       </div>
 
     </div>
