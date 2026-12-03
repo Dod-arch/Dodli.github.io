@@ -207,7 +207,7 @@ Usability & accessibility writing · Knowledge base management · US English sty
 Markdown · HTML & CSS · Structured authoring · Process workflow design · API documentation (Postman, Swagger)
 
 **Tools**
-Document360 · Confluence · Jira · Camtasia · Snagit · Canva · Draw.io · Claude AI · Gemini
+Document360 · Confluence · Jira · Camtasia · Snagit · Canva · SharePoint · Draw.io · Claude AI · Gemini
 
 **Methodologies**
 Agile / Scrum · UAT · Information mapping & architecture · Project & people management
