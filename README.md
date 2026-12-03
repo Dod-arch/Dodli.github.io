@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35780813/README.md)
 # Dodli Nandi
 
 **Information Developer II at Whatfix · Technical Writing · Knowledge Management · Product Content**
